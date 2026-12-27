@@ -121,7 +121,7 @@ Para validar el control de acceso basado en roles (**RBAC**), el tenant instituc
 | Perfil | Rol en Token (`roles`) | Identificador UPN | Nombre de Prueba | Permisos y Capacidades en la Interfaz |
 | :--- | :--- | :--- | :--- | :--- |
 | **Administrador** | `ROLE_ADMINISTRADOR` | `tonystark@cvillarp.onmicrosoft.com` | **Tony Stark** | • Acceso global irrestricto.<br>• Visualización de la **Bandeja Global de Solicitudes** con columna de usuario solicitante.<br>• Supervisión total de incidencias.<br>• Gestión y administración del catálogo corporativo (categorías y prioridades). |
-| **Operador** | `ROLE_OPERADOR` | `bruce@cvillarp.onmicrosoft.com` | **Bruce Banner** | • Acceso a la **Bandeja Global de Requerimientos** para atención de incidentes.<br>• Visualización de solicitantes y detalles técnicos.<br>• Capacidad operativa para gestionar y transicionar estados de tickets (`Asignar`, `En Proceso`, `Resolver`). |
+| **Operador** | `ROLE_OPERADOR` | `brucebanner@cvillarp.onmicrosoft.com` | **Bruce Banner** | • Acceso a la **Bandeja Global de Requerimientos** para atención de incidentes.<br>• Visualización de solicitantes y detalles técnicos.<br>• Capacidad operativa para gestionar y transicionar estados de tickets (`Asignar`, `En Proceso`, `Resolver`). |
 | **Cliente** | `ROLE_CLIENTE` | `peterparker@cvillarp.onmicrosoft.com` | **Peter Parker** | • Vista filtrada y restringida: **"Mis Solicitudes de Soporte"** (solo ve sus propios tickets).<br>• Permiso para **Crear nuevos requerimientos** mediante el formulario.<br>• Sin acceso a solicitudes de terceros ni a módulos administrativos. |
 
 > [!NOTE]
